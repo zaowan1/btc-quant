@@ -1,0 +1,421 @@
+BTC OBSERVER STRATEGY SKELETON V3 DASHBOARD
+updated_at: 2026-03-22 00:26:33 UTC
+symbols_scanned: BTC/USDT:USDT, ETH/USDT:USDT, SOL/USDT:USDT
+shared_timeframe: 1h
+system_stage: observation_system_maturing
+current_active_book: BTC_LONG / BTC_SHORT / ETH_LONG
+current_scope_guardrail: continue observing the current active book; do not reopen SOL, reopen ETH short, expand symbols, or enable auto-execution / complex allocation yet
+
+scan_priority
+top_focus_symbol: BTC/USDT:USDT
+top_focus_direction: SHORT
+top_focus_score: 68
+top_focus_allow_trade: NO
+top_focus_entry_quality_label: weak
+top_focus_reject_reason: score_below_mixed_strategy_threshold
+top_focus_policy: observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none
+top_focus_recommended_policy: keep_tradable
+top_focus_alignment_status: aligned
+top_focus_status_hint: fully tradable and healthy
+top_focus_realtime_activity: unavailable
+top_focus_realtime_price_change_3m: N/A%
+top_focus_realtime_trade_count_3m: 0
+top_focus_realtime_breakout_watch: NO
+top_focus_atr_regime: low
+top_focus_atr_risk_budget_multiplier: 0.92
+top_focus_atr_participation_posture: cautious
+top_focus_atr_management_posture: conservative
+top_focus_news_context: neutral news context
+top_focus_planned_entry: 68782.10
+top_focus_planned_stop: 69468.00
+top_focus_planned_tp1: 68210.51
+top_focus_planned_tp2: 67715.14
+top_focus_risk_posture: blocked_setup | atr=cautious/conservative
+top_focus_execution: posture=isolated_reduced_risk margin_mode=isolated leverage=2.00x capital=10000.00
+top_focus_execution_size: qty=0.0509 notional=3500.00 margin_required=1750.00 risk_amount=34.90
+top_focus_execution_costs: total_cost=4.92 scale_policy=add_position=not_allowed|reduce_position=allowed|partial_tp=enabled
+factor_monitor_status: noisy_score_detected
+top_factor_issue: score_bucket_noise
+
+Four-Pool Summary
+  scan_visible_count: 3
+  scan_passed_count: 2
+  candidate_visible_count: 2
+  candidate_waiting_count: 2
+  tradable_qualified_count: 0
+  active_position_count: 0
+  scan_visible_symbols: BTC/USDT:USDT, ETH/USDT:USDT, SOL/USDT:USDT
+  scan_passed_symbols: BTC/USDT:USDT, ETH/USDT:USDT
+  candidate_visible_symbols: BTC/USDT:USDT, ETH/USDT:USDT
+  candidate_waiting_symbols: BTC/USDT:USDT, ETH/USDT:USDT
+  tradable_symbols: none
+  active_position_symbols: none
+  scan_rejected_symbols: SOL/USDT:USDT=experimental_realtime_unavailable
+  candidate_waiting_reasons: BTC/USDT:USDT=gate:score_below_mixed_strategy_threshold|mixed_regime_not_graduated_to_paper; ETH/USDT:USDT=policy_block:eth_short_locked_until_short_side_graduates|short_not_graduated_to_paper|mixed_regime_not_graduated_to_paper
+  transition_count_this_run: 2
+  transition_this_run: BTC/USDT:USDT market_scan_pool -> candidate_pool reason=candidate_visible_pending_tradable_checks reject=gate:score_below_mixed_strategy_threshold
+  transition_this_run: ETH/USDT:USDT market_scan_pool -> candidate_pool reason=candidate_visible_pending_tradable_checks reject=policy_block:eth_short_locked_until_short_side_graduates
+
+Candidate -> Tradable Conversion Diagnostics
+  scan_visible_count: 3
+  scan_passed_count: 2
+  candidate_visible_count: 2
+  candidate_waiting_count: 2
+  tradable_qualified_count: 0
+  active_position_count: 0
+  candidate_to_tradable_conversion_rate: 0.00%
+  blocked_reason_rank: entry_quality_weak=1271, breakout_quality_too_weak=772, short_quality_warning_overload=752, policy_block:sol_observer_only_until_coin_graduates=674, short_close_location_too_weak=572, sar_trend_misaligned=561, score_below_mixed_strategy_threshold=536, short_structure_not_clean=508
+  structural_blocks: policy_block:sol_observer_only_until_coin_graduates=674, policy_block:eth_short_locked_until_short_side_graduates=330, mixed_regime_not_graduated_to_paper=2, short_not_graduated_to_paper=1
+  timing_blocks: entry_quality_weak=1271, breakout_quality_too_weak=772, short_close_location_too_weak=572, sar_trend_misaligned=561, short_structure_not_clean=508, short_follow_through_not_confirmed=492
+  possible_design_blocks: none_clear_yet
+  recent_observer_latest_counts: scan=3, candidate=3, tradable=0
+  recent_observer_avg_counts: scan=2.76, candidate=1.06, tradable=0.00
+  BTC/USDT:USDT: assessment=expected_guardrail_plus_extra_timing_blocks, latest_blocks=gate:score_below_mixed_strategy_threshold|mixed_regime_not_graduated_to_paper, expected_guardrails=mixed_regime_not_graduated_to_paper, extra_timing_blocks=gate:score_below_mixed_strategy_threshold, historical_top=entry_quality_weak=408,breakout_quality_too_weak=243,short_quality_warning_overload=243
+  ETH/USDT:USDT: assessment=expected_conservative_guardrail, latest_blocks=policy_block:eth_short_locked_until_short_side_graduates|short_not_graduated_to_paper|mixed_regime_not_graduated_to_paper, expected_guardrails=policy_block:eth_short_locked_until_short_side_graduates|short_not_graduated_to_paper|mixed_regime_not_graduated_to_paper, extra_timing_blocks=none, historical_top=entry_quality_weak=420,policy_block:eth_short_locked_until_short_side_graduates=329,short_quality_warning_overload=270
+  SOL/USDT:USDT: assessment=scan_stage_blocked, latest_blocks=none, expected_guardrails=none, extra_timing_blocks=none, historical_top=policy_block:sol_observer_only_until_coin_graduates=674,entry_quality_weak=443,breakout_quality_too_weak=271
+  insight: tradable_pool stays at 0 because expected guardrails and timing-quality gates are stacking
+
+Dynamic Multi-Symbol Trade Plan
+  decision: no_trade
+  decision_reason: no_symbol_cleared_tradable_qualification
+  selected_symbol: today_no_trade
+  selected_direction: NONE
+  selected_market_state: none
+  allow_active_position_pool: NO
+  active_position_conflict_count: 0
+  focus_symbol: BTC/USDT:USDT
+  execution_plan: capital=10000.00 equity=10000.00 margin_mode=isolated leverage=2.00x posture=isolated_reduced_risk
+  execution_risk: risk_per_trade=1.00% risk_amount=34.90 max_loss_with_cost=39.83
+  execution_size: qty=0.0509 notional=3500.00 margin_required=1750.00 margin_usage=17.50% (cap=18.00%)
+  execution_targets: entry=68782.10 stop=69468.00 tp1=68210.51 tp2=67715.14
+  execution_costs: fee_rate=0.04% slippage_rate=0.03% entry_cost=2.45 exit_cost=2.47 total_cost=4.92
+  scale_policy: add_position=not_allowed|reduce_position=allowed|partial_tp=enabled (tp1_qty=0.0254, tp2_qty=0.0254)
+  execution_caps: margin_usage_cap_applied | max_notional_cap_applied
+  rank#1 BTC/USDT:USDT: direction=SHORT, market=mixed, pool=candidate_pool, tradable=NO, score=1.24, lifecycle=live_ready, factor_health=weak, not_selected_reason=gate:score_below_mixed_strategy_threshold, primary_risks=profile_fit_mismatched|coin_factor_health_weak|mixed_factor_health_weak
+  rank#2 ETH/USDT:USDT: direction=SHORT, market=mixed, pool=candidate_pool, tradable=NO, score=1.12, lifecycle=live_ready, factor_health=weak, not_selected_reason=policy_block:eth_short_locked_until_short_side_graduates, primary_risks=profile_fit_mismatched|coin_factor_health_weak|short_factor_health_weak|mixed_factor_health_weak|short_risk_weak
+  rank#3 SOL/USDT:USDT: direction=SHORT, market=mixed, pool=market_scan_pool, tradable=NO, score=0.84, lifecycle=observing, factor_health=weak, not_selected_reason=scan_not_passed_candidate_stage, primary_risks=profile_fit_sample_building|coin_factor_health_weak|short_factor_health_weak|mixed_factor_health_weak|short_risk_weak
+
+Lifecycle & Graduation Summary
+  BTC/USDT:USDT: coin_stage=live_ready, LONG=semi_auto, SHORT=paper, trend=live_ready, mixed=observing, policy_posture=shared_skeleton_open_subject_to_graduation, policy_locks=none
+  ETH/USDT:USDT: coin_stage=live_ready, LONG=live_ready, SHORT=observing, trend=semi_auto, mixed=observing, policy_posture=long_only_until_short_side_graduates, policy_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked
+  SOL/USDT:USDT: coin_stage=observing, LONG=observing, SHORT=observing, trend=observing, mixed=observing, policy_posture=observer_only_until_coin_graduates, policy_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked
+  insight: coin-level live_ready now: BTC/USDT:USDT, ETH/USDT:USDT
+
+Strategy Profile Layer
+  BTC/USDT:USDT: status=profiled, samples=19, win_rate=84.21%, net_pnl=1067.63, profit_factor=4.16, early_failure_rate=31.58%, max_drawdown_pct=1.09%, preferred_directions=LONG,SHORT, preferred_regimes=trend, common_reject_reasons=entry_quality_weak|score_below_mixed_strategy_threshold|breakout_quality_too_weak|short_quality_warning_overload
+  ETH/USDT:USDT: status=profiled, samples=16, win_rate=81.25%, net_pnl=692.61, profit_factor=3.05, early_failure_rate=37.50%, max_drawdown_pct=1.07%, preferred_directions=LONG, preferred_regimes=trend, common_reject_reasons=symbol_policy_short_disabled|entry_quality_weak|short_quality_warning_overload|short_structure_not_clean
+  SOL/USDT:USDT: status=unprofiled, samples=0, win_rate=N/A%, net_pnl=0.00, profit_factor=N/A, early_failure_rate=N/A%, max_drawdown_pct=N/A%, preferred_directions=none, preferred_regimes=none, common_reject_reasons=symbol_policy_observer_only|entry_quality_weak|breakout_quality_too_weak|sar_trend_misaligned
+  insight: strongest current coin profile: BTC/USDT:USDT net_pnl=1067.63, pf=4.16
+
+Layered Factor Health
+  global_status: weak (top_issue=score_bucket_noise)
+  BTC/USDT:USDT: coin=healthy, LONG=healthy, SHORT=healthy, trend=healthy, mixed=weak, range=weak, summary=coin=healthy, LONG=healthy, SHORT=healthy, trend=healthy, mixed=weak
+  ETH/USDT:USDT: coin=healthy, LONG=healthy, SHORT=weak, trend=healthy, mixed=weak, range=weak, summary=coin=healthy, LONG=healthy, SHORT=weak, trend=healthy, mixed=weak
+  SOL/USDT:USDT: coin=weak, LONG=weak, SHORT=weak, trend=weak, mixed=weak, range=weak, summary=coin=weak, LONG=weak, SHORT=weak, trend=weak, mixed=weak
+
+Trade Quality Focus
+  score_noise_flag: YES
+  score_focus_insight: extreme 90+ scores still look noisier than the 80-89 bucket
+  high_score_acceptable_count: 12 (early_failure_rate=33.33%)
+  mixed_low_atr_trade_count: 0, low_atr_short_trade_count: 2
+  mixed_takeaway: mixed still underperforms trend and should stay more selective before tradable qualification
+  atr_takeaway: Low ATR entries are currently the more fragile bucket. Low-ATR SHORT setups look more fragile than low-ATR LONGs.
+  early_failure_takeaway: early failures are still mostly immediate stop-outs, which points more to entry timing and continuation quality than to exit management
+  trial_micro_tuning: mixed_low_atr_high_score_requires_strong_entry, low_atr_short_extreme_score_requires_strong_entry
+
+Shadow / Paper Guard Monitor
+[shadow_score_noise_guard]
+- trigger_basis: 90+ score with non-strong entry label inside low ATR conditions
+- scope_note: score_90_plus_non_strong_low_atr_cluster
+- already_live_reference: NO
+- blocked_trade_count: 2 (9.52% of reference)
+- blocked_hypothetical: net_pnl=132.62, pf=N/A, early_failure_rate=50.00%
+- reference_after_shadow_block: n=19, net_pnl=706.22, pf=2.57, early_failure_rate=42.11%
+- estimated_change_if_shadow_only: net_pnl=-132.62, pf=-0.29, early_failure=0.75%
+- expected_primary_improvement: conversion_quality
+- evidence_strength: watchlist
+- evaluated_clusters: score_90_plus_non_strong_low_atr_cluster: n=2, pnl=132.62, pf=N/A, early_failure=50.00% | score_90_plus_non_strong_breakout_soft_cluster: n=8, pnl=670.29, pf=N/A, early_failure=12.50% | score_90_plus_non_strong_continuation_below_strong_band: n=4, pnl=75.06, pf=1.69, early_failure=25.00%
+[shadow_long_entry_timing_guard]
+- trigger_basis: LONG 90+ entries with stretched bar extension, soft follow-through support, or soft breakout+continuation quality
+- scope_note: narrow_long_90_plus_timing_risk_cluster
+- already_live_reference: NO
+- blocked_trade_count: 7 (38.89% of reference)
+- blocked_hypothetical: net_pnl=20.94, pf=1.09, early_failure_rate=42.86%
+- reference_after_shadow_block: n=11, net_pnl=562.91, pf=3.46, early_failure_rate=45.45%
+- estimated_change_if_shadow_only: net_pnl=-20.94, pf=1.16, early_failure=-1.01%
+- expected_primary_improvement: early_failure
+- evidence_strength: watchlist
+- tag_counts: stretched_entry=5, follow_through_soft=3, continuation_soft=4, breakout_soft=7
+- note: This shadow guard stays paper-only for now and only tags long 90+ entries that still look stretched or follow-through soft at entry.
+[shadow_eth_long_hidden_failure_guard]
+- trigger_basis: ETH long hidden-failure cluster already identified by the narrow continuation cleanliness audit
+- scope_note: existing_eth_long_hidden_failure_reference_cluster
+- already_live_reference: YES
+- blocked_trade_count: 13
+- blocked_hypothetical: net_pnl=-520.77, pf=0.41, early_failure_rate=61.54%
+- reference_after_shadow_block: n=16, net_pnl=692.61, pf=3.05, early_failure_rate=37.50%
+- estimated_change_if_shadow_only: net_pnl=N/A, pf=N/A, early_failure=24.04%
+- expected_primary_improvement: eth_long_hidden_failure_prevention
+- evidence_strength: strong
+- note: blocked ETH longs still score well on raw features, but their hypothetical forward performance is poor; this looks more like a real hidden-failure cluster than a lucky short window | This stays separate from the real warning streak because it is only an audit reference cluster.
+  strongest_shadow_evidence: shadow_eth_long_hidden_failure_guard (strong)
+  best_real_promotion_candidate: shadow_score_noise_guard
+  best_real_promotion_scope: score_90_plus_non_strong_low_atr_cluster
+  best_real_promotion_expected_improvement: conversion_quality
+  promotion_readiness_note: keep_this_as_shadow_only_until_more_samples_arrive
+
+System Stability Monitor
+  system_warning_today: YES
+  system_warning_streak_days: 11
+  warning_reasons: profit_factor_down:3.61->3.61 | factor_replace_candidate:signal_score_bucket
+
+----------------------
+symbol: BTC/USDT:USDT
+latest_bar_time: 2026-03-22 00:00:00 UTC
+price: 68782.10
+current_pool: candidate_pool
+pool_enter_reason: candidate_visible_pending_tradable_checks
+last_pool_reject_reason: gate:score_below_mixed_strategy_threshold
+coin_class: core
+lifecycle_stage: live_ready
+profile_status: profiled
+factor_health_status: weak
+graduation_coin_stage: live_ready
+market_state: mixed
+strategy_type: trend_following_strict
+symbol_policy: observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none
+symbol_policy_recommendation: keep_tradable
+policy_alignment_status: aligned
+symbol_status_hint: fully tradable and healthy
+direction: SHORT
+signal_score: 68
+allow_trade: NO
+reject_reason: score_below_mixed_strategy_threshold
+breakout_quality_score: 5
+continuation_quality_score: 40
+entry_quality_label: weak
+realtime_last_price: N/A
+realtime_activity: unavailable
+realtime_price_change_3m: N/A%
+realtime_trade_count_3m: 0
+realtime_breakout_watch: NO
+atr_regime: low
+atr_risk_budget_multiplier: 0.92
+atr_participation_posture: cautious
+atr_management_posture: conservative
+news_context: neutral news context
+planned_tradeable_flag: NO
+planned_position_posture: blocked_setup
+planned_entry_price: 68782.10
+planned_stop_price: 69468.00
+planned_tp1_price: 68210.51
+planned_tp2_price: 67715.14
+planned_atr_regime: low
+planned_risk_budget_multiplier: 0.92
+planned_atr_participation_posture: cautious
+planned_atr_management_posture: conservative
+planned_stop_distance_atr: 1.80
+planned_tp1_distance_atr: 1.50
+planned_tp2_distance_atr: 2.80
+planned_current_pool: candidate_pool
+planned_lifecycle_stage: live_ready
+planned_profile_status: profiled
+planned_factor_health_status: weak
+planned_graduation_stage: live_ready
+planned_scheduler_rank: 1
+planned_scheduler_score: 1.24
+planned_scheduler_selected: NO
+planned_allow_active_position_pool: NO
+planned_policy_context: observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none
+planned_caution_flags: short_body_strength_weak | short_close_location_weak | short_breakdown_not_clean | short_follow_through_not_confirmed | blocked:score_below_mixed_strategy_threshold | atr:cautious | atr_mgmt:conservative
+planned_primary_risks: profile_fit_mismatched | coin_factor_health_weak | mixed_factor_health_weak
+planned_competition_note: gate:score_below_mixed_strategy_threshold
+execution_plan: capital=10000.00 equity=10000.00 margin_mode=isolated leverage=2.00x posture=isolated_reduced_risk
+execution_risk: risk_per_trade=1.00% risk_amount=34.90 max_loss_with_cost=39.83
+execution_size: qty=0.0509 notional=3500.00 margin_required=1750.00 margin_usage=17.50% (cap=18.00%)
+execution_targets: entry=68782.10 stop=69468.00 tp1=68210.51 tp2=67715.14
+execution_costs: fee_rate=0.04% slippage_rate=0.03% entry_cost=2.45 exit_cost=2.47 total_cost=4.92
+scale_policy: add_position=not_allowed|reduce_position=allowed|partial_tp=enabled (tp1_qty=0.0254, tp2_qty=0.0254)
+execution_caps: margin_usage_cap_applied | max_notional_cap_applied
+quality_warnings: short_body_strength_weak | short_close_location_weak | short_breakdown_not_clean | short_follow_through_not_confirmed
+gate_reasons: score_below_mixed_strategy_threshold, entry_quality_weak, breakout_quality_too_weak, mixed_adx_too_low, mixed_breakout_quality_too_weak, mixed_quality_warnings_too_many, short_adx_too_low, short_breakout_quality_too_weak, short_body_strength_too_weak, short_close_location_too_weak, short_quality_warning_overload, mixed_short_quality_warning_overload, mixed_short_follow_through_not_confirmed, mixed_short_follow_through_too_weak, mixed_short_adx_not_strong_enough
+open_position: none
+
+----------------------
+symbol: SOL/USDT:USDT
+latest_bar_time: 2026-03-22 00:00:00 UTC
+price: 87.00
+current_pool: market_scan_pool
+pool_enter_reason: scan_failed_candidate_entry
+last_pool_reject_reason: experimental_realtime_unavailable
+coin_class: experimental
+lifecycle_stage: observing
+profile_status: unprofiled
+factor_health_status: weak
+graduation_coin_stage: observing
+market_state: mixed
+strategy_type: trend_following_strict
+symbol_policy: observer_only=YES, allow_long=YES, allow_short=NO, coin_class=experimental, policy_posture=observer_only_until_coin_graduates, graduation_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked
+symbol_policy_recommendation: observer_only
+policy_alignment_status: aligned
+symbol_status_hint: observer-only is now the cleaner posture
+direction: SHORT
+signal_score: 73
+allow_trade: NO
+reject_reason: symbol_policy_observer_only
+breakout_quality_score: 15
+continuation_quality_score: 40
+entry_quality_label: acceptable
+realtime_last_price: N/A
+realtime_activity: unavailable
+realtime_price_change_3m: N/A%
+realtime_trade_count_3m: 0
+realtime_breakout_watch: NO
+atr_regime: low
+atr_risk_budget_multiplier: 0.92
+atr_participation_posture: cautious
+atr_management_posture: conservative
+news_context: neutral news context
+planned_tradeable_flag: NO
+planned_position_posture: policy_blocked_watch
+planned_entry_price: 87.00
+planned_stop_price: 88.16
+planned_tp1_price: 86.03
+planned_tp2_price: 85.20
+planned_atr_regime: low
+planned_risk_budget_multiplier: 0.92
+planned_atr_participation_posture: cautious
+planned_atr_management_posture: conservative
+planned_stop_distance_atr: 1.80
+planned_tp1_distance_atr: 1.50
+planned_tp2_distance_atr: 2.80
+planned_current_pool: market_scan_pool
+planned_lifecycle_stage: observing
+planned_profile_status: unprofiled
+planned_factor_health_status: weak
+planned_graduation_stage: observing
+planned_scheduler_rank: 3
+planned_scheduler_score: 0.84
+planned_scheduler_selected: NO
+planned_allow_active_position_pool: NO
+planned_policy_context: observer_only=YES, allow_long=YES, allow_short=NO, coin_class=experimental, policy_posture=observer_only_until_coin_graduates, graduation_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked
+planned_caution_flags: short_close_location_weak | short_breakdown_not_clean | short_follow_through_not_confirmed | blocked:symbol_policy_observer_only | atr:cautious | atr_mgmt:conservative
+planned_primary_risks: profile_fit_sample_building | coin_factor_health_weak | short_factor_health_weak | mixed_factor_health_weak | short_risk_weak
+planned_competition_note: scan_not_passed_candidate_stage
+execution_plan: capital=10000.00 equity=10000.00 margin_mode=isolated leverage=1.50x posture=observer_only_until_coin_graduates
+execution_risk: risk_per_trade=1.00% risk_amount=35.99 max_loss_with_cost=39.80
+execution_size: qty=31.0345 notional=2700.00 margin_required=1800.00 margin_usage=18.00% (cap=18.00%)
+execution_targets: entry=87.00 stop=88.16 tp1=86.03 tp2=85.20
+execution_costs: fee_rate=0.04% slippage_rate=0.03% entry_cost=1.89 exit_cost=1.92 total_cost=3.81
+scale_policy: add_position=not_allowed|reduce_position=allowed|partial_tp=enabled (tp1_qty=15.5172, tp2_qty=15.5172)
+execution_caps: margin_usage_cap_applied | max_notional_cap_applied
+quality_warnings: short_close_location_weak | short_breakdown_not_clean | short_follow_through_not_confirmed
+gate_reasons: symbol_policy_observer_only, score_below_mixed_strategy_threshold, mixed_breakout_quality_too_weak, mixed_quality_warnings_too_many, short_body_strength_too_weak, short_close_location_too_weak, short_quality_warning_overload, mixed_short_quality_warning_overload, mixed_short_follow_through_not_confirmed, mixed_short_follow_through_too_weak, mixed_short_adx_not_strong_enough
+open_position: none
+
+----------------------
+symbol: ETH/USDT:USDT
+latest_bar_time: 2026-03-22 00:00:00 UTC
+price: 2076.80
+current_pool: candidate_pool
+pool_enter_reason: candidate_visible_pending_tradable_checks
+last_pool_reject_reason: policy_block:eth_short_locked_until_short_side_graduates
+coin_class: core
+lifecycle_stage: live_ready
+profile_status: profiled
+factor_health_status: weak
+graduation_coin_stage: live_ready
+market_state: mixed
+strategy_type: trend_following_strict
+symbol_policy: observer_only=NO, allow_long=YES, allow_short=NO, coin_class=core, policy_posture=long_only_until_short_side_graduates, graduation_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked
+symbol_policy_recommendation: long_only
+policy_alignment_status: aligned
+symbol_status_hint: long-only remains the cleaner posture
+direction: SHORT
+signal_score: 83
+allow_trade: NO
+reject_reason: symbol_policy_short_disabled
+breakout_quality_score: 0
+continuation_quality_score: 40
+entry_quality_label: weak
+realtime_last_price: N/A
+realtime_activity: unavailable
+realtime_price_change_3m: N/A%
+realtime_trade_count_3m: 0
+realtime_breakout_watch: NO
+atr_regime: low
+atr_risk_budget_multiplier: 0.92
+atr_participation_posture: cautious
+atr_management_posture: conservative
+news_context: neutral news context
+planned_tradeable_flag: NO
+planned_position_posture: policy_blocked_watch
+planned_entry_price: 2076.80
+planned_stop_price: 2104.19
+planned_tp1_price: 2053.97
+planned_tp2_price: 2034.19
+planned_atr_regime: low
+planned_risk_budget_multiplier: 0.92
+planned_atr_participation_posture: cautious
+planned_atr_management_posture: conservative
+planned_stop_distance_atr: 1.80
+planned_tp1_distance_atr: 1.50
+planned_tp2_distance_atr: 2.80
+planned_current_pool: candidate_pool
+planned_lifecycle_stage: live_ready
+planned_profile_status: profiled
+planned_factor_health_status: weak
+planned_graduation_stage: live_ready
+planned_scheduler_rank: 2
+planned_scheduler_score: 1.12
+planned_scheduler_selected: NO
+planned_allow_active_position_pool: NO
+planned_policy_context: observer_only=NO, allow_long=YES, allow_short=NO, coin_class=core, policy_posture=long_only_until_short_side_graduates, graduation_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked
+planned_caution_flags: short_body_strength_weak | short_close_location_weak | short_bar_range_quality_not_ideal | short_breakdown_not_clean | short_follow_through_not_confirmed | blocked:symbol_policy_short_disabled | atr:cautious | atr_mgmt:conservative
+planned_primary_risks: profile_fit_mismatched | coin_factor_health_weak | short_factor_health_weak | mixed_factor_health_weak | short_risk_weak
+planned_competition_note: policy_block:eth_short_locked_until_short_side_graduates
+execution_plan: capital=10000.00 equity=10000.00 margin_mode=isolated leverage=2.00x posture=long_only_until_short_side_graduates
+execution_risk: risk_per_trade=1.00% risk_amount=46.16 max_loss_with_cost=51.09
+execution_size: qty=1.6853 notional=3500.00 margin_required=1750.00 margin_usage=17.50% (cap=18.00%)
+execution_targets: entry=2076.80 stop=2104.19 tp1=2053.97 tp2=2034.19
+execution_costs: fee_rate=0.04% slippage_rate=0.03% entry_cost=2.45 exit_cost=2.48 total_cost=4.93
+scale_policy: add_position=not_allowed|reduce_position=allowed|partial_tp=enabled (tp1_qty=0.8426, tp2_qty=0.8426)
+execution_caps: margin_usage_cap_applied | max_notional_cap_applied
+quality_warnings: short_body_strength_weak | short_close_location_weak | short_bar_range_quality_not_ideal | short_breakdown_not_clean | short_follow_through_not_confirmed
+gate_reasons: symbol_policy_short_disabled, score_below_mixed_strategy_threshold, entry_quality_weak, breakout_quality_too_weak, mixed_breakout_quality_too_weak, mixed_quality_warnings_too_many, short_breakout_quality_too_weak, short_body_strength_too_weak, short_close_location_too_weak, short_quality_warning_overload, mixed_short_quality_warning_overload, mixed_short_follow_through_not_confirmed, mixed_short_follow_through_too_weak, mixed_short_adx_not_strong_enough
+open_position: none
+
+----------------------
+historical_stats
+----------------------
+total_trades: 35
+win_rate: 82.86%
+net_pnl: 1760.24
+profit_factor: 3.61
+max_drawdown: 1.16%
+
+symbol_historical_snapshot
+  BTC/USDT:USDT: trades=19, win_rate=84.21%, net_pnl=1067.63, profit_factor=4.16
+  ETH/USDT:USDT: trades=16, win_rate=81.25%, net_pnl=692.61, profit_factor=3.05
+  SOL/USDT:USDT: trades=0, win_rate=N/A%, net_pnl=0.00, profit_factor=N/A
+  insight: top contributor: BTC/USDT:USDT (1067.63); weakest now: ETH/USDT:USDT (692.61)
+
+Symbol Policy Snapshot
+  BTC/USDT:USDT policy: enable_trading=YES, observer_only=NO, allow_long=YES, allow_short=YES, override_applied=NO, disabled_sides=none, policy_context=observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none
+  ETH/USDT:USDT policy: enable_trading=YES, observer_only=NO, allow_long=YES, allow_short=NO, override_applied=NO, disabled_sides=SHORT, policy_context=observer_only=NO, allow_long=YES, allow_short=NO, coin_class=core, policy_posture=long_only_until_short_side_graduates, graduation_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked
+  SOL/USDT:USDT policy: enable_trading=YES, observer_only=YES, allow_long=YES, allow_short=NO, override_applied=NO, disabled_sides=SHORT, policy_context=observer_only=YES, allow_long=YES, allow_short=NO, coin_class=experimental, policy_posture=observer_only_until_coin_graduates, graduation_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked
+  observer_only_symbols: SOL/USDT:USDT
+  insight: tradable now: BTC/USDT:USDT(long+short), ETH/USDT:USDT(long-only); observer-only now: SOL/USDT:USDT
+
+Symbol Policy Recommendation
+  BTC/USDT:USDT: current_policy=keep_tradable, recommended_policy=keep_tradable, alignment_status=aligned, recommendation_reason=current tradable profile still has no clear side-level failure
+  ETH/USDT:USDT: current_policy=long_only, recommended_policy=long_only, alignment_status=aligned, recommendation_reason=LONG is healthy while SHORT is disabled or not needed right now
+  SOL/USDT:USDT: current_policy=observer_only, recommended_policy=observer_only, alignment_status=aligned, recommendation_reason=observer-only now matches the cleaner posture for this symbol
+  insight: current live posture is aligned with or more conservative than recommendations
+
+Policy Alignment Review
+  BTC/USDT:USDT: current_policy=keep_tradable, recommended_policy=keep_tradable, alignment_status=aligned
+  ETH/USDT:USDT: current_policy=long_only, recommended_policy=long_only, alignment_status=aligned
+  SOL/USDT:USDT: current_policy=observer_only, recommended_policy=observer_only, alignment_status=aligned
+  insight: current live posture is aligned with or more conservative than recommendations
+

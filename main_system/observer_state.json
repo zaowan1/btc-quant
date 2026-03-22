@@ -1,0 +1,1981 @@
+{
+  "version": "v4_multi_symbol_pools",
+  "symbol_states": {
+    "BTC/USDT:USDT": {
+      "symbol": "BTC/USDT:USDT",
+      "enabled": true,
+      "scan_rank": 1,
+      "current_pool": "candidate_pool",
+      "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+      "last_pool_transition_time": "2026-03-22 00:26:28 UTC",
+      "last_pool_reject_reason": "gate:score_below_mixed_strategy_threshold",
+      "coin_class": "core",
+      "lifecycle_stage": "live_ready",
+      "policy_snapshot": {
+        "enable_trading": true,
+        "observer_only": false,
+        "allow_long": true,
+        "allow_short": true,
+        "summary": "observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none",
+        "coin_class": "core",
+        "override_applied": false,
+        "lifecycle_stage": "live_ready",
+        "graduation_guardrails": [],
+        "graduation_overlay_mode": "additive_policy_overlay"
+      },
+      "profile_status": {
+        "status": "profiled",
+        "summary": "samples=19, preferred_directions=LONG,SHORT, preferred_regimes=trend",
+        "sample_count": 19,
+        "preferred_directions": [
+          "LONG",
+          "SHORT"
+        ],
+        "preferred_regimes": [
+          "trend"
+        ],
+        "common_failure_patterns": [
+          "stop_loss"
+        ],
+        "common_reject_reasons": [
+          "entry_quality_weak",
+          "score_below_mixed_strategy_threshold",
+          "breakout_quality_too_weak",
+          "short_quality_warning_overload"
+        ],
+        "coin_profile": {
+          "count": 19,
+          "win_rate": 84.21052631578947,
+          "net_pnl": 1067.6270884977544,
+          "avg_pnl": 56.19089939461865,
+          "profit_factor": 4.15521636542215,
+          "early_failure_rate": 31.57894736842105,
+          "max_drawdown_pct": 1.085584252395385
+        },
+        "direction_profiles": {
+          "LONG": {
+            "count": 14,
+            "win_rate": 78.57142857142857,
+            "net_pnl": 605.485221525287,
+            "avg_pnl": 43.248944394663354,
+            "profit_factor": 2.7894233862743163,
+            "early_failure_rate": 35.714285714285715,
+            "max_drawdown_pct": 1.1325122822486635
+          },
+          "SHORT": {
+            "count": 5,
+            "win_rate": 100.0,
+            "net_pnl": 462.1418669724674,
+            "avg_pnl": 92.42837339449349,
+            "profit_factor": Infinity,
+            "early_failure_rate": 20.0,
+            "max_drawdown_pct": 0.0
+          }
+        },
+        "regime_profiles": {
+          "trend": {
+            "count": 18,
+            "win_rate": 83.33333333333334,
+            "net_pnl": 951.0665066997698,
+            "avg_pnl": 52.83702814998721,
+            "profit_factor": 3.8107385423934947,
+            "early_failure_rate": 33.33333333333333,
+            "max_drawdown_pct": 1.085584252395385
+          },
+          "mixed": {
+            "count": 1,
+            "win_rate": 100.0,
+            "net_pnl": 116.56058179798451,
+            "avg_pnl": 116.56058179798451,
+            "profit_factor": Infinity,
+            "early_failure_rate": 0.0,
+            "max_drawdown_pct": 0.0
+          },
+          "range": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          }
+        },
+        "win_rate": 84.21052631578947,
+        "net_pnl": 1067.6270884977544,
+        "profit_factor": 4.15521636542215,
+        "early_failure_rate": 31.57894736842105,
+        "max_drawdown_pct": 1.085584252395385
+      },
+      "factor_health_status": {
+        "status": "weak",
+        "summary": "coin=healthy, LONG=healthy, SHORT=healthy, trend=healthy, mixed=weak",
+        "global": {
+          "status": "weak",
+          "note": "global monitor: score_bucket_noise",
+          "sample_count": 0,
+          "profit_factor": null,
+          "net_pnl": 0.0,
+          "early_failure_rate": null
+        },
+        "coin": {
+          "status": "healthy",
+          "note": "BTC/USDT:USDT coin: healthy",
+          "sample_count": 19,
+          "profit_factor": 4.15521636542215,
+          "net_pnl": 1067.6270884977544,
+          "early_failure_rate": 31.57894736842105
+        },
+        "directions": {
+          "LONG": {
+            "status": "healthy",
+            "note": "BTC/USDT:USDT LONG: healthy",
+            "sample_count": 14,
+            "profit_factor": 2.7894233862743163,
+            "net_pnl": 605.485221525287,
+            "early_failure_rate": 35.714285714285715
+          },
+          "SHORT": {
+            "status": "healthy",
+            "note": "BTC/USDT:USDT SHORT: healthy",
+            "sample_count": 5,
+            "profit_factor": Infinity,
+            "net_pnl": 462.1418669724674,
+            "early_failure_rate": 20.0
+          }
+        },
+        "regimes": {
+          "trend": {
+            "status": "healthy",
+            "note": "BTC/USDT:USDT trend: healthy",
+            "sample_count": 18,
+            "profit_factor": 3.8107385423934947,
+            "net_pnl": 951.0665066997698,
+            "early_failure_rate": 33.33333333333333
+          },
+          "mixed": {
+            "status": "weak",
+            "note": "BTC/USDT:USDT mixed: sample or quality still light",
+            "sample_count": 1,
+            "profit_factor": Infinity,
+            "net_pnl": 116.56058179798451,
+            "early_failure_rate": 0.0
+          },
+          "range": {
+            "status": "weak",
+            "note": "BTC/USDT:USDT range: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          }
+        },
+        "top_issue": "score_bucket_noise"
+      },
+      "graduation_status": {
+        "coin": {
+          "stage": "live_ready",
+          "qualified": true,
+          "reason": "clean_samples_across_window",
+          "sample_count": 19,
+          "observation_bars": 17,
+          "win_rate": 84.21052631578947,
+          "net_pnl": 1067.6270884977544,
+          "profit_factor": 4.15521636542215,
+          "max_drawdown_pct": 1.085584252395385,
+          "early_failure_rate": 31.57894736842105,
+          "consecutive_loss_risk": "normal"
+        },
+        "directions": {
+          "LONG": {
+            "stage": "semi_auto",
+            "qualified": true,
+            "reason": "semi_auto_ready_but_not_live_ready",
+            "sample_count": 14,
+            "observation_bars": 17,
+            "win_rate": 78.57142857142857,
+            "net_pnl": 605.485221525287,
+            "profit_factor": 2.7894233862743163,
+            "max_drawdown_pct": 1.1325122822486635,
+            "early_failure_rate": 35.714285714285715,
+            "consecutive_loss_risk": "normal"
+          },
+          "SHORT": {
+            "stage": "paper",
+            "qualified": true,
+            "reason": "paper_samples_accumulating",
+            "sample_count": 5,
+            "observation_bars": 17,
+            "win_rate": 100.0,
+            "net_pnl": 462.1418669724674,
+            "profit_factor": Infinity,
+            "max_drawdown_pct": 0.0,
+            "early_failure_rate": 20.0,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "regimes": {
+          "trend": {
+            "stage": "live_ready",
+            "qualified": true,
+            "reason": "clean_samples_across_window",
+            "sample_count": 18,
+            "observation_bars": 17,
+            "win_rate": 83.33333333333334,
+            "net_pnl": 951.0665066997698,
+            "profit_factor": 3.8107385423934947,
+            "max_drawdown_pct": 1.085584252395385,
+            "early_failure_rate": 33.33333333333333,
+            "consecutive_loss_risk": "normal"
+          },
+          "mixed": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "not_enough_paper_samples",
+            "sample_count": 1,
+            "observation_bars": 17,
+            "win_rate": 100.0,
+            "net_pnl": 116.56058179798451,
+            "profit_factor": Infinity,
+            "max_drawdown_pct": 0.0,
+            "early_failure_rate": 0.0,
+            "consecutive_loss_risk": "normal"
+          },
+          "range": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 17,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "effective_policy_posture": "shared_skeleton_open_subject_to_graduation",
+        "policy_lock_reasons": [],
+        "last_review_time": "2026-03-22 00:26:28 UTC"
+      },
+      "risk_layer_status": {
+        "global": "healthy",
+        "coin": "healthy",
+        "direction": {
+          "LONG": "healthy",
+          "SHORT": "healthy"
+        },
+        "regime": {
+          "trend": "healthy",
+          "mixed": "weak",
+          "range": "healthy"
+        },
+        "summary": "existing risk guard retained; additive layered overlay attached"
+      },
+      "pool_transition_log": [
+        {
+          "transition_time": "2026-03-22 00:26:28 UTC",
+          "symbol": "BTC/USDT:USDT",
+          "from_pool": "market_scan_pool",
+          "to_pool": "candidate_pool",
+          "reason": "candidate_visible_pending_tradable_checks",
+          "reject_reason": "gate:score_below_mixed_strategy_threshold"
+        }
+      ],
+      "last_scan_snapshot": {
+        "symbol": "BTC/USDT:USDT",
+        "enabled": true,
+        "scan_rank": 1,
+        "coin_class": "core",
+        "avg_quote_volume_24h": 248168313.69800416,
+        "last_quote_volume": 966556058.1956,
+        "atr_pct": 0.00554006264503615,
+        "volatility_available": true,
+        "data_completeness_score": 1.0,
+        "realtime_activity_score": 0.0,
+        "realtime_activity_label": "unavailable",
+        "realtime_breakout_watch": false,
+        "realtime_status": "unavailable",
+        "news_context_hint": "none",
+        "liquidity_ratio": 1.0,
+        "volume_ratio": 1.0,
+        "scan_score": 85.0,
+        "candidate_flag": true,
+        "scan_pass_reasons": [
+          "realtime_activity_soft_watch"
+        ],
+        "scan_reject_reasons": [],
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "scan_passed_to_candidate_visibility",
+        "last_pool_reject_reason": null
+      },
+      "last_tradable_snapshot": {
+        "tradable_flag": false,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "gate:score_below_mixed_strategy_threshold",
+        "profile_match": {
+          "status": "mismatched",
+          "direction_fit": "preferred",
+          "regime_fit": "misfit",
+          "score": 0.55,
+          "summary": "direction=preferred, regime=misfit"
+        },
+        "risk_layer": {
+          "global": "healthy",
+          "coin": "healthy",
+          "direction": {
+            "LONG": "healthy",
+            "SHORT": "healthy"
+          },
+          "regime": {
+            "trend": "healthy",
+            "mixed": "weak",
+            "range": "healthy"
+          },
+          "summary": "existing risk guard retained; additive layered overlay attached"
+        },
+        "reject_reasons": [
+          "gate:score_below_mixed_strategy_threshold",
+          "mixed_regime_not_graduated_to_paper"
+        ],
+        "warnings": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "mixed_factor_health_weak"
+        ]
+      },
+      "last_scheduler_snapshot": {
+        "symbol": "BTC/USDT:USDT",
+        "rank": 1,
+        "scheduler_score": 1.2425,
+        "direction": "SHORT",
+        "market_state": "mixed",
+        "tradable_flag": false,
+        "current_pool": "candidate_pool",
+        "lifecycle_stage": "live_ready",
+        "profile_match_status": "mismatched",
+        "factor_health_status": "weak",
+        "scan_score": 85.0,
+        "primary_risks": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "mixed_factor_health_weak"
+        ],
+        "not_selected_reason": "gate:score_below_mixed_strategy_threshold",
+        "allow_active_position_pool": false
+      },
+      "balance": 11067.627088497753,
+      "peak_balance": 11067.627088497753,
+      "consecutive_losses": 0,
+      "daily_realized_pnl": 0.0,
+      "daily_pnl_date": "2026-03-22",
+      "daily_loss_limit_hit": false,
+      "recent_loss_streak_hit": false,
+      "market_state_block": false,
+      "strategy_pause_reason": null,
+      "paused_until": null,
+      "pause_reason": null,
+      "open_position": null,
+      "last_processed_time": "2026-03-22 00:00:00",
+      "trade_id_seq": 20,
+      "last_management_event": "2026-03-17 01:00:00 | tp2 reached at 75971.54",
+      "last_management_event_time": "2026-03-17 01:00:00",
+      "latest_trade_plan_preview": {
+        "symbol": "BTC/USDT:USDT",
+        "timeframe": "1h",
+        "direction": "SHORT",
+        "planned_tradeable_flag": false,
+        "planned_position_posture": "blocked_setup",
+        "planned_policy_context": "observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none",
+        "planned_atr_regime": "low",
+        "planned_risk_budget_multiplier": 0.92,
+        "planned_atr_participation_posture": "cautious",
+        "planned_atr_management_posture": "conservative",
+        "planned_caution_flags": [
+          "short_body_strength_weak",
+          "short_close_location_weak",
+          "short_breakdown_not_clean",
+          "short_follow_through_not_confirmed",
+          "blocked:score_below_mixed_strategy_threshold",
+          "atr:cautious",
+          "atr_mgmt:conservative"
+        ],
+        "planned_entry_price": 68782.1,
+        "planned_stop_price": 69468.00285714286,
+        "planned_tp1_price": 68210.5142857143,
+        "planned_tp2_price": 67715.14000000001,
+        "planned_stop_distance_atr": 1.7999999999999896,
+        "planned_tp1_distance_atr": 1.500000000000004,
+        "planned_tp2_distance_atr": 2.7999999999999923,
+        "planned_current_pool": "candidate_pool",
+        "planned_pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "planned_lifecycle_stage": "live_ready",
+        "planned_profile_status": "profiled",
+        "planned_factor_health_status": "weak",
+        "planned_graduation_stage": "live_ready",
+        "planned_scheduler_rank": 1,
+        "planned_scheduler_score": 1.2425,
+        "planned_scheduler_selected": false,
+        "planned_allow_active_position_pool": false,
+        "planned_competition_note": "gate:score_below_mixed_strategy_threshold",
+        "planned_primary_risks": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "mixed_factor_health_weak"
+        ],
+        "planned_trade_plan_summary": "SHORT entry=68782.10 stop=69468.00 tp1=68210.51 tp2=67715.14 posture=blocked_setup exec=isolated@2.00x qty=0.0509 risk=34.90 cost=4.92 atr=cautious/conservative | pool=candidate_pool | rank=1 | selected=NO",
+        "planned_account_capital": 10000.0,
+        "planned_account_equity": 10000.0,
+        "planned_risk_per_trade_pct": 1.0,
+        "planned_risk_amount_quote": 34.90239466372754,
+        "planned_raw_risk_budget_quote": 92.0,
+        "planned_margin_mode": "isolated",
+        "planned_leverage": 2.0,
+        "planned_suggested_entry_price": 68782.1,
+        "planned_stop_loss_price": 69468.00285714286,
+        "planned_take_profit_1": 68210.5142857143,
+        "planned_take_profit_2": 67715.14000000001,
+        "planned_qty": 0.050885332084946513,
+        "planned_tp1_qty": 0.025442666042473257,
+        "planned_tp2_qty": 0.025442666042473257,
+        "planned_notional_value": 3500.0,
+        "planned_estimated_margin_required": 1750.0,
+        "planned_margin_usage_pct": 17.5,
+        "planned_max_margin_usage_pct": 18.0,
+        "planned_max_notional_per_trade": 3500.0,
+        "planned_fee_rate": 0.0004,
+        "planned_slippage_rate": 0.0003,
+        "planned_estimated_entry_cost": 2.45,
+        "planned_estimated_exit_cost": 2.4744316762646092,
+        "planned_estimated_total_cost": 4.924431676264609,
+        "planned_max_loss_with_cost_quote": 39.82682633999215,
+        "planned_execution_posture": "isolated_reduced_risk",
+        "planned_add_position_allowed": false,
+        "planned_reduce_position_allowed": true,
+        "planned_partial_tp_enabled": true,
+        "planned_scale_policy": "add_position=not_allowed|reduce_position=allowed|partial_tp=enabled",
+        "planned_execution_cap_flags": [
+          "margin_usage_cap_applied",
+          "max_notional_cap_applied"
+        ]
+      },
+      "latest_trade_plan_time": null
+    },
+    "ETH/USDT:USDT": {
+      "symbol": "ETH/USDT:USDT",
+      "enabled": true,
+      "scan_rank": 2,
+      "current_pool": "candidate_pool",
+      "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+      "last_pool_transition_time": "2026-03-22 00:26:28 UTC",
+      "last_pool_reject_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+      "coin_class": "core",
+      "lifecycle_stage": "live_ready",
+      "policy_snapshot": {
+        "enable_trading": true,
+        "observer_only": false,
+        "allow_long": true,
+        "allow_short": false,
+        "summary": "observer_only=NO, allow_long=YES, allow_short=NO, coin_class=core, policy_posture=long_only_until_short_side_graduates, graduation_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked",
+        "coin_class": "core",
+        "override_applied": false,
+        "lifecycle_stage": "live_ready",
+        "graduation_guardrails": [
+          "eth_short_locked_until_short_side_graduates",
+          "short_side_manually_locked"
+        ],
+        "graduation_overlay_mode": "additive_policy_overlay"
+      },
+      "profile_status": {
+        "status": "profiled",
+        "summary": "samples=16, preferred_directions=LONG, preferred_regimes=trend",
+        "sample_count": 16,
+        "preferred_directions": [
+          "LONG"
+        ],
+        "preferred_regimes": [
+          "trend"
+        ],
+        "common_failure_patterns": [
+          "stop_loss"
+        ],
+        "common_reject_reasons": [
+          "symbol_policy_short_disabled",
+          "entry_quality_weak",
+          "short_quality_warning_overload",
+          "short_structure_not_clean"
+        ],
+        "coin_profile": {
+          "count": 16,
+          "win_rate": 81.25,
+          "net_pnl": 692.6081778961684,
+          "avg_pnl": 43.288011118510525,
+          "profit_factor": 3.0541525052489464,
+          "early_failure_rate": 37.5,
+          "max_drawdown_pct": 1.0740748548382903
+        },
+        "direction_profiles": {
+          "LONG": {
+            "count": 16,
+            "win_rate": 81.25,
+            "net_pnl": 692.6081778961684,
+            "avg_pnl": 43.288011118510525,
+            "profit_factor": 3.0541525052489464,
+            "early_failure_rate": 37.5,
+            "max_drawdown_pct": 1.0740748548382903
+          },
+          "SHORT": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          }
+        },
+        "regime_profiles": {
+          "trend": {
+            "count": 14,
+            "win_rate": 85.71428571428571,
+            "net_pnl": 692.1316908657336,
+            "avg_pnl": 49.43797791898097,
+            "profit_factor": 4.130668533657937,
+            "early_failure_rate": 35.714285714285715,
+            "max_drawdown_pct": 1.0648643636175272
+          },
+          "mixed": {
+            "count": 2,
+            "win_rate": 50.0,
+            "net_pnl": 0.4764870304349671,
+            "avg_pnl": 0.23824351521748355,
+            "profit_factor": 1.0041043369011269,
+            "early_failure_rate": 50.0,
+            "max_drawdown_pct": 1.1475583816530168
+          },
+          "range": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          }
+        },
+        "win_rate": 81.25,
+        "net_pnl": 692.6081778961684,
+        "profit_factor": 3.0541525052489464,
+        "early_failure_rate": 37.5,
+        "max_drawdown_pct": 1.0740748548382903
+      },
+      "factor_health_status": {
+        "status": "weak",
+        "summary": "coin=healthy, LONG=healthy, SHORT=weak, trend=healthy, mixed=weak",
+        "global": {
+          "status": "weak",
+          "note": "global monitor: score_bucket_noise",
+          "sample_count": 0,
+          "profit_factor": null,
+          "net_pnl": 0.0,
+          "early_failure_rate": null
+        },
+        "coin": {
+          "status": "healthy",
+          "note": "ETH/USDT:USDT coin: healthy",
+          "sample_count": 16,
+          "profit_factor": 3.0541525052489464,
+          "net_pnl": 692.6081778961684,
+          "early_failure_rate": 37.5
+        },
+        "directions": {
+          "LONG": {
+            "status": "healthy",
+            "note": "ETH/USDT:USDT LONG: healthy",
+            "sample_count": 16,
+            "profit_factor": 3.0541525052489464,
+            "net_pnl": 692.6081778961684,
+            "early_failure_rate": 37.5
+          },
+          "SHORT": {
+            "status": "weak",
+            "note": "ETH/USDT:USDT SHORT: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          }
+        },
+        "regimes": {
+          "trend": {
+            "status": "healthy",
+            "note": "ETH/USDT:USDT trend: healthy",
+            "sample_count": 14,
+            "profit_factor": 4.130668533657937,
+            "net_pnl": 692.1316908657336,
+            "early_failure_rate": 35.714285714285715
+          },
+          "mixed": {
+            "status": "weak",
+            "note": "ETH/USDT:USDT mixed: sample or quality still light",
+            "sample_count": 2,
+            "profit_factor": 1.0041043369011269,
+            "net_pnl": 0.4764870304349671,
+            "early_failure_rate": 50.0
+          },
+          "range": {
+            "status": "weak",
+            "note": "ETH/USDT:USDT range: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          }
+        },
+        "top_issue": "score_bucket_noise"
+      },
+      "graduation_status": {
+        "coin": {
+          "stage": "live_ready",
+          "qualified": true,
+          "reason": "clean_samples_across_window",
+          "sample_count": 16,
+          "observation_bars": 15,
+          "win_rate": 81.25,
+          "net_pnl": 692.6081778961684,
+          "profit_factor": 3.0541525052489464,
+          "max_drawdown_pct": 1.0740748548382903,
+          "early_failure_rate": 37.5,
+          "consecutive_loss_risk": "normal"
+        },
+        "directions": {
+          "LONG": {
+            "stage": "live_ready",
+            "qualified": true,
+            "reason": "clean_samples_across_window",
+            "sample_count": 16,
+            "observation_bars": 15,
+            "win_rate": 81.25,
+            "net_pnl": 692.6081778961684,
+            "profit_factor": 3.0541525052489464,
+            "max_drawdown_pct": 1.0740748548382903,
+            "early_failure_rate": 37.5,
+            "consecutive_loss_risk": "normal"
+          },
+          "SHORT": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "regimes": {
+          "trend": {
+            "stage": "semi_auto",
+            "qualified": true,
+            "reason": "semi_auto_ready_but_not_live_ready",
+            "sample_count": 14,
+            "observation_bars": 15,
+            "win_rate": 85.71428571428571,
+            "net_pnl": 692.1316908657336,
+            "profit_factor": 4.130668533657937,
+            "max_drawdown_pct": 1.0648643636175272,
+            "early_failure_rate": 35.714285714285715,
+            "consecutive_loss_risk": "normal"
+          },
+          "mixed": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "not_enough_paper_samples",
+            "sample_count": 2,
+            "observation_bars": 15,
+            "win_rate": 50.0,
+            "net_pnl": 0.4764870304349671,
+            "profit_factor": 1.0041043369011269,
+            "max_drawdown_pct": 1.1475583816530168,
+            "early_failure_rate": 50.0,
+            "consecutive_loss_risk": "normal"
+          },
+          "range": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "effective_policy_posture": "long_only_until_short_side_graduates",
+        "policy_lock_reasons": [
+          "eth_short_locked_until_short_side_graduates",
+          "short_side_manually_locked"
+        ],
+        "last_review_time": "2026-03-22 00:26:28 UTC"
+      },
+      "risk_layer_status": {
+        "global": "healthy",
+        "coin": "healthy",
+        "direction": {
+          "LONG": "healthy",
+          "SHORT": "weak"
+        },
+        "regime": {
+          "trend": "healthy",
+          "mixed": "weak",
+          "range": "healthy"
+        },
+        "summary": "existing risk guard retained; additive layered overlay attached"
+      },
+      "pool_transition_log": [
+        {
+          "transition_time": "2026-03-22 00:26:28 UTC",
+          "symbol": "ETH/USDT:USDT",
+          "from_pool": "market_scan_pool",
+          "to_pool": "candidate_pool",
+          "reason": "candidate_visible_pending_tradable_checks",
+          "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+        }
+      ],
+      "last_scan_snapshot": {
+        "symbol": "ETH/USDT:USDT",
+        "enabled": true,
+        "scan_rank": 2,
+        "coin_class": "core",
+        "avg_quote_volume_24h": 196857644.4754896,
+        "last_quote_volume": 863170037.3824,
+        "atr_pct": 0.0073272066916134455,
+        "volatility_available": true,
+        "data_completeness_score": 1.0,
+        "realtime_activity_score": 0.0,
+        "realtime_activity_label": "unavailable",
+        "realtime_breakout_watch": false,
+        "realtime_status": "unavailable",
+        "news_context_hint": "none",
+        "liquidity_ratio": 0.7932,
+        "volume_ratio": 0.893,
+        "scan_score": 74.06,
+        "candidate_flag": true,
+        "scan_pass_reasons": [
+          "realtime_activity_soft_watch"
+        ],
+        "scan_reject_reasons": [],
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "scan_passed_to_candidate_visibility",
+        "last_pool_reject_reason": null
+      },
+      "last_tradable_snapshot": {
+        "tradable_flag": false,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+        "profile_match": {
+          "status": "mismatched",
+          "direction_fit": "misfit",
+          "regime_fit": "misfit",
+          "score": 0.1,
+          "summary": "direction=misfit, regime=misfit"
+        },
+        "risk_layer": {
+          "global": "healthy",
+          "coin": "healthy",
+          "direction": {
+            "LONG": "healthy",
+            "SHORT": "weak"
+          },
+          "regime": {
+            "trend": "healthy",
+            "mixed": "weak",
+            "range": "healthy"
+          },
+          "summary": "existing risk guard retained; additive layered overlay attached"
+        },
+        "reject_reasons": [
+          "policy_block:eth_short_locked_until_short_side_graduates",
+          "short_not_graduated_to_paper",
+          "mixed_regime_not_graduated_to_paper"
+        ],
+        "warnings": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ]
+      },
+      "last_scheduler_snapshot": {
+        "symbol": "ETH/USDT:USDT",
+        "rank": 2,
+        "scheduler_score": 1.1175,
+        "direction": "SHORT",
+        "market_state": "mixed",
+        "tradable_flag": false,
+        "current_pool": "candidate_pool",
+        "lifecycle_stage": "live_ready",
+        "profile_match_status": "mismatched",
+        "factor_health_status": "weak",
+        "scan_score": 74.06,
+        "primary_risks": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ],
+        "not_selected_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+        "allow_active_position_pool": false
+      },
+      "balance": 10692.60817789617,
+      "peak_balance": 10808.701725261679,
+      "consecutive_losses": 1,
+      "daily_realized_pnl": 0.0,
+      "daily_pnl_date": "2026-03-22",
+      "daily_loss_limit_hit": false,
+      "recent_loss_streak_hit": false,
+      "market_state_block": false,
+      "strategy_pause_reason": null,
+      "paused_until": null,
+      "pause_reason": null,
+      "open_position": null,
+      "last_processed_time": "2026-03-22 00:00:00",
+      "trade_id_seq": 17,
+      "last_management_event": "2026-03-18 00:00:00 | opened LONG strategy=trend_following_strict",
+      "last_management_event_time": "2026-03-18 00:00:00",
+      "latest_trade_plan_preview": {
+        "symbol": "ETH/USDT:USDT",
+        "timeframe": "1h",
+        "direction": "SHORT",
+        "planned_tradeable_flag": false,
+        "planned_position_posture": "policy_blocked_watch",
+        "planned_policy_context": "observer_only=NO, allow_long=YES, allow_short=NO, coin_class=core, policy_posture=long_only_until_short_side_graduates, graduation_locks=eth_short_locked_until_short_side_graduates|short_side_manually_locked",
+        "planned_atr_regime": "low",
+        "planned_risk_budget_multiplier": 0.92,
+        "planned_atr_participation_posture": "cautious",
+        "planned_atr_management_posture": "conservative",
+        "planned_caution_flags": [
+          "short_body_strength_weak",
+          "short_close_location_weak",
+          "short_bar_range_quality_not_ideal",
+          "short_breakdown_not_clean",
+          "short_follow_through_not_confirmed",
+          "blocked:symbol_policy_short_disabled",
+          "atr:cautious",
+          "atr_mgmt:conservative"
+        ],
+        "planned_entry_price": 2076.8,
+        "planned_stop_price": 2104.190857142857,
+        "planned_tp1_price": 2053.974285714286,
+        "planned_tp2_price": 2034.1920000000002,
+        "planned_stop_distance_atr": 1.799999999999992,
+        "planned_tp1_distance_atr": 1.4999999999999984,
+        "planned_tp2_distance_atr": 2.800000000000006,
+        "planned_current_pool": "candidate_pool",
+        "planned_pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "planned_lifecycle_stage": "live_ready",
+        "planned_profile_status": "profiled",
+        "planned_factor_health_status": "weak",
+        "planned_graduation_stage": "live_ready",
+        "planned_scheduler_rank": 2,
+        "planned_scheduler_score": 1.1175,
+        "planned_scheduler_selected": false,
+        "planned_allow_active_position_pool": false,
+        "planned_competition_note": "policy_block:eth_short_locked_until_short_side_graduates",
+        "planned_primary_risks": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ],
+        "planned_trade_plan_summary": "SHORT entry=2076.80 stop=2104.19 tp1=2053.97 tp2=2034.19 posture=policy_blocked_watch exec=isolated@2.00x qty=1.6853 risk=46.16 cost=4.93 atr=cautious/conservative | pool=candidate_pool | rank=2 | selected=NO",
+        "planned_account_capital": 10000.0,
+        "planned_account_equity": 10000.0,
+        "planned_risk_per_trade_pct": 1.0,
+        "planned_risk_amount_quote": 46.1614021571645,
+        "planned_raw_risk_budget_quote": 92.0,
+        "planned_margin_mode": "isolated",
+        "planned_leverage": 2.0,
+        "planned_suggested_entry_price": 2076.8,
+        "planned_stop_loss_price": 2104.190857142857,
+        "planned_take_profit_1": 2053.974285714286,
+        "planned_take_profit_2": 2034.1920000000002,
+        "planned_qty": 1.6852850539291215,
+        "planned_tp1_qty": 0.8426425269645608,
+        "planned_tp2_qty": 0.8426425269645608,
+        "planned_notional_value": 3500.0,
+        "planned_estimated_margin_required": 1750.0,
+        "planned_margin_usage_pct": 17.5,
+        "planned_max_margin_usage_pct": 18.0,
+        "planned_max_notional_per_trade": 3500.0,
+        "planned_fee_rate": 0.0004,
+        "planned_slippage_rate": 0.0003,
+        "planned_estimated_entry_cost": 2.45,
+        "planned_estimated_exit_cost": 2.4823129815100153,
+        "planned_estimated_total_cost": 4.932312981510016,
+        "planned_max_loss_with_cost_quote": 51.09371513867452,
+        "planned_execution_posture": "long_only_until_short_side_graduates",
+        "planned_add_position_allowed": false,
+        "planned_reduce_position_allowed": true,
+        "planned_partial_tp_enabled": true,
+        "planned_scale_policy": "add_position=not_allowed|reduce_position=allowed|partial_tp=enabled",
+        "planned_execution_cap_flags": [
+          "margin_usage_cap_applied",
+          "max_notional_cap_applied"
+        ]
+      },
+      "latest_trade_plan_time": null
+    },
+    "SOL/USDT:USDT": {
+      "symbol": "SOL/USDT:USDT",
+      "enabled": true,
+      "scan_rank": 3,
+      "current_pool": "market_scan_pool",
+      "pool_enter_reason": "scan_failed_candidate_entry",
+      "last_pool_transition_time": null,
+      "last_pool_reject_reason": "experimental_realtime_unavailable",
+      "coin_class": "experimental",
+      "lifecycle_stage": "observing",
+      "policy_snapshot": {
+        "enable_trading": true,
+        "observer_only": true,
+        "allow_long": true,
+        "allow_short": false,
+        "summary": "observer_only=YES, allow_long=YES, allow_short=NO, coin_class=experimental, policy_posture=observer_only_until_coin_graduates, graduation_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked",
+        "coin_class": "experimental",
+        "override_applied": false,
+        "lifecycle_stage": "observing",
+        "graduation_guardrails": [
+          "sol_observer_only_until_coin_graduates",
+          "short_side_manually_locked"
+        ],
+        "graduation_overlay_mode": "additive_policy_overlay"
+      },
+      "profile_status": {
+        "status": "unprofiled",
+        "summary": "samples=0, preferred_directions=none, preferred_regimes=none",
+        "sample_count": 0,
+        "preferred_directions": [],
+        "preferred_regimes": [],
+        "common_failure_patterns": [],
+        "common_reject_reasons": [
+          "symbol_policy_observer_only",
+          "entry_quality_weak",
+          "breakout_quality_too_weak",
+          "sar_trend_misaligned"
+        ],
+        "coin_profile": {
+          "count": 0,
+          "win_rate": null,
+          "net_pnl": 0.0,
+          "avg_pnl": null,
+          "profit_factor": null,
+          "early_failure_rate": null,
+          "max_drawdown_pct": null
+        },
+        "direction_profiles": {
+          "LONG": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          },
+          "SHORT": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          }
+        },
+        "regime_profiles": {
+          "trend": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          },
+          "mixed": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          },
+          "range": {
+            "count": 0,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "avg_pnl": null,
+            "profit_factor": null,
+            "early_failure_rate": null,
+            "max_drawdown_pct": null
+          }
+        },
+        "win_rate": null,
+        "net_pnl": 0.0,
+        "profit_factor": null,
+        "early_failure_rate": null,
+        "max_drawdown_pct": null
+      },
+      "factor_health_status": {
+        "status": "weak",
+        "summary": "coin=weak, LONG=weak, SHORT=weak, trend=weak, mixed=weak",
+        "global": {
+          "status": "weak",
+          "note": "global monitor: score_bucket_noise",
+          "sample_count": 0,
+          "profit_factor": null,
+          "net_pnl": 0.0,
+          "early_failure_rate": null
+        },
+        "coin": {
+          "status": "weak",
+          "note": "SOL/USDT:USDT coin: no sample yet",
+          "sample_count": 0,
+          "profit_factor": null,
+          "net_pnl": 0.0,
+          "early_failure_rate": null
+        },
+        "directions": {
+          "LONG": {
+            "status": "weak",
+            "note": "SOL/USDT:USDT LONG: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          },
+          "SHORT": {
+            "status": "weak",
+            "note": "SOL/USDT:USDT SHORT: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          }
+        },
+        "regimes": {
+          "trend": {
+            "status": "weak",
+            "note": "SOL/USDT:USDT trend: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          },
+          "mixed": {
+            "status": "weak",
+            "note": "SOL/USDT:USDT mixed: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          },
+          "range": {
+            "status": "weak",
+            "note": "SOL/USDT:USDT range: no sample yet",
+            "sample_count": 0,
+            "profit_factor": null,
+            "net_pnl": 0.0,
+            "early_failure_rate": null
+          }
+        },
+        "top_issue": "score_bucket_noise"
+      },
+      "graduation_status": {
+        "coin": {
+          "stage": "observing",
+          "qualified": false,
+          "reason": "needs_observation_window",
+          "sample_count": 0,
+          "observation_bars": 15,
+          "win_rate": null,
+          "net_pnl": 0.0,
+          "profit_factor": null,
+          "max_drawdown_pct": null,
+          "early_failure_rate": null,
+          "consecutive_loss_risk": "normal"
+        },
+        "directions": {
+          "LONG": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          },
+          "SHORT": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "regimes": {
+          "trend": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          },
+          "mixed": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          },
+          "range": {
+            "stage": "observing",
+            "qualified": false,
+            "reason": "needs_observation_window",
+            "sample_count": 0,
+            "observation_bars": 15,
+            "win_rate": null,
+            "net_pnl": 0.0,
+            "profit_factor": null,
+            "max_drawdown_pct": null,
+            "early_failure_rate": null,
+            "consecutive_loss_risk": "normal"
+          }
+        },
+        "effective_policy_posture": "observer_only_until_coin_graduates",
+        "policy_lock_reasons": [
+          "sol_observer_only_until_coin_graduates",
+          "short_side_manually_locked"
+        ],
+        "last_review_time": "2026-03-22 00:26:28 UTC"
+      },
+      "risk_layer_status": {
+        "global": "healthy",
+        "coin": "healthy",
+        "direction": {
+          "LONG": "healthy",
+          "SHORT": "weak"
+        },
+        "regime": {
+          "trend": "healthy",
+          "mixed": "weak",
+          "range": "healthy"
+        },
+        "summary": "existing risk guard retained; additive layered overlay attached"
+      },
+      "pool_transition_log": [],
+      "last_scan_snapshot": {
+        "symbol": "SOL/USDT:USDT",
+        "enabled": true,
+        "scan_rank": 3,
+        "coin_class": "experimental",
+        "avg_quote_volume_24h": 43645597.53727917,
+        "last_quote_volume": 173369146.47,
+        "atr_pct": 0.007405582922824311,
+        "volatility_available": true,
+        "data_completeness_score": 1.0,
+        "realtime_activity_score": 0.0,
+        "realtime_activity_label": "unavailable",
+        "realtime_breakout_watch": false,
+        "realtime_status": "unavailable",
+        "news_context_hint": "none",
+        "liquidity_ratio": 0.1759,
+        "volume_ratio": 0.1794,
+        "scan_score": 31.52,
+        "candidate_flag": false,
+        "scan_pass_reasons": [],
+        "scan_reject_reasons": [
+          "experimental_realtime_unavailable"
+        ],
+        "current_pool": "market_scan_pool",
+        "pool_enter_reason": "scan_failed_candidate_entry",
+        "last_pool_reject_reason": "experimental_realtime_unavailable"
+      },
+      "last_tradable_snapshot": {
+        "tradable_flag": false,
+        "current_pool": "market_scan_pool",
+        "pool_enter_reason": "scan_failed_candidate_entry",
+        "last_pool_reject_reason": "scan_not_passed_candidate_stage",
+        "profile_match": {
+          "status": "sample_building",
+          "direction_fit": "unprofiled",
+          "regime_fit": "unprofiled",
+          "score": 0.4,
+          "summary": "direction=unprofiled, regime=unprofiled"
+        },
+        "risk_layer": {
+          "global": "healthy",
+          "coin": "healthy",
+          "direction": {
+            "LONG": "healthy",
+            "SHORT": "weak"
+          },
+          "regime": {
+            "trend": "healthy",
+            "mixed": "weak",
+            "range": "healthy"
+          },
+          "summary": "existing risk guard retained; additive layered overlay attached"
+        },
+        "reject_reasons": [
+          "scan_not_passed_candidate_stage",
+          "policy_block:sol_observer_only_until_coin_graduates",
+          "coin_not_graduated_to_paper",
+          "short_not_graduated_to_paper",
+          "mixed_regime_not_graduated_to_paper"
+        ],
+        "warnings": [
+          "profile_fit_sample_building",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ]
+      },
+      "last_scheduler_snapshot": {
+        "symbol": "SOL/USDT:USDT",
+        "rank": 3,
+        "scheduler_score": 0.8429,
+        "direction": "SHORT",
+        "market_state": "mixed",
+        "tradable_flag": false,
+        "current_pool": "market_scan_pool",
+        "lifecycle_stage": "observing",
+        "profile_match_status": "sample_building",
+        "factor_health_status": "weak",
+        "scan_score": 31.52,
+        "primary_risks": [
+          "profile_fit_sample_building",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ],
+        "not_selected_reason": "scan_not_passed_candidate_stage",
+        "allow_active_position_pool": false
+      },
+      "balance": 10000.0,
+      "peak_balance": 10000.0,
+      "consecutive_losses": 0,
+      "daily_realized_pnl": 0.0,
+      "daily_pnl_date": "2026-03-22",
+      "daily_loss_limit_hit": false,
+      "recent_loss_streak_hit": false,
+      "market_state_block": false,
+      "strategy_pause_reason": null,
+      "paused_until": null,
+      "pause_reason": null,
+      "open_position": null,
+      "last_processed_time": "2026-03-22 00:00:00",
+      "trade_id_seq": 1,
+      "last_management_event": null,
+      "last_management_event_time": null,
+      "latest_trade_plan_preview": {
+        "symbol": "SOL/USDT:USDT",
+        "timeframe": "1h",
+        "direction": "SHORT",
+        "planned_tradeable_flag": false,
+        "planned_position_posture": "policy_blocked_watch",
+        "planned_policy_context": "observer_only=YES, allow_long=YES, allow_short=NO, coin_class=experimental, policy_posture=observer_only_until_coin_graduates, graduation_locks=sol_observer_only_until_coin_graduates|short_side_manually_locked",
+        "planned_atr_regime": "low",
+        "planned_risk_budget_multiplier": 0.92,
+        "planned_atr_participation_posture": "cautious",
+        "planned_atr_management_posture": "conservative",
+        "planned_caution_flags": [
+          "short_close_location_weak",
+          "short_breakdown_not_clean",
+          "short_follow_through_not_confirmed",
+          "blocked:symbol_policy_observer_only",
+          "atr:cautious",
+          "atr_mgmt:conservative"
+        ],
+        "planned_entry_price": 87.0,
+        "planned_stop_price": 88.15971428571429,
+        "planned_tp1_price": 86.03357142857143,
+        "planned_tp2_price": 85.196,
+        "planned_stop_distance_atr": 1.8,
+        "planned_tp1_distance_atr": 1.499999999999989,
+        "planned_tp2_distance_atr": 2.8,
+        "planned_current_pool": "market_scan_pool",
+        "planned_pool_enter_reason": "scan_failed_candidate_entry",
+        "planned_lifecycle_stage": "observing",
+        "planned_profile_status": "unprofiled",
+        "planned_factor_health_status": "weak",
+        "planned_graduation_stage": "observing",
+        "planned_scheduler_rank": 3,
+        "planned_scheduler_score": 0.8429,
+        "planned_scheduler_selected": false,
+        "planned_allow_active_position_pool": false,
+        "planned_competition_note": "scan_not_passed_candidate_stage",
+        "planned_primary_risks": [
+          "profile_fit_sample_building",
+          "coin_factor_health_weak",
+          "short_factor_health_weak",
+          "mixed_factor_health_weak",
+          "short_risk_weak"
+        ],
+        "planned_trade_plan_summary": "SHORT entry=87.00 stop=88.16 tp1=86.03 tp2=85.20 posture=policy_blocked_watch exec=isolated@1.50x qty=31.0345 risk=35.99 cost=3.81 atr=cautious/conservative | pool=market_scan_pool | rank=3 | selected=NO",
+        "planned_account_capital": 10000.0,
+        "planned_account_equity": 10000.0,
+        "planned_risk_per_trade_pct": 1.0,
+        "planned_risk_amount_quote": 35.99113300492615,
+        "planned_raw_risk_budget_quote": 92.0,
+        "planned_margin_mode": "isolated",
+        "planned_leverage": 1.5,
+        "planned_suggested_entry_price": 87.0,
+        "planned_stop_loss_price": 88.15971428571429,
+        "planned_take_profit_1": 86.03357142857143,
+        "planned_take_profit_2": 85.196,
+        "planned_qty": 31.03448275862069,
+        "planned_tp1_qty": 15.517241379310345,
+        "planned_tp2_qty": 15.517241379310345,
+        "planned_notional_value": 2700.0,
+        "planned_estimated_margin_required": 1800.0,
+        "planned_margin_usage_pct": 18.0,
+        "planned_max_margin_usage_pct": 18.0,
+        "planned_max_notional_per_trade": 3500.0,
+        "planned_fee_rate": 0.0004,
+        "planned_slippage_rate": 0.0003,
+        "planned_estimated_entry_cost": 1.89,
+        "planned_estimated_exit_cost": 1.9151937931034484,
+        "planned_estimated_total_cost": 3.8051937931034483,
+        "planned_max_loss_with_cost_quote": 39.7963267980296,
+        "planned_execution_posture": "observer_only_until_coin_graduates",
+        "planned_add_position_allowed": false,
+        "planned_reduce_position_allowed": true,
+        "planned_partial_tp_enabled": true,
+        "planned_scale_policy": "add_position=not_allowed|reduce_position=allowed|partial_tp=enabled",
+        "planned_execution_cap_flags": [
+          "margin_usage_cap_applied",
+          "max_notional_cap_applied"
+        ]
+      },
+      "latest_trade_plan_time": null
+    }
+  },
+  "pool_state": {
+    "market_scan_pool": [
+      {
+        "symbol": "BTC/USDT:USDT",
+        "scan_rank": 1,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "gate:score_below_mixed_strategy_threshold",
+        "coin_class": "core",
+        "lifecycle_stage": "live_ready",
+        "factor_health_status": "weak",
+        "profile_status": "profiled",
+        "graduation_status": "live_ready",
+        "direction": "SHORT",
+        "market_state": "mixed"
+      },
+      {
+        "symbol": "ETH/USDT:USDT",
+        "scan_rank": 2,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+        "coin_class": "core",
+        "lifecycle_stage": "live_ready",
+        "factor_health_status": "weak",
+        "profile_status": "profiled",
+        "graduation_status": "live_ready",
+        "direction": "SHORT",
+        "market_state": "mixed"
+      },
+      {
+        "symbol": "SOL/USDT:USDT",
+        "scan_rank": 3,
+        "current_pool": "market_scan_pool",
+        "pool_enter_reason": "scan_failed_candidate_entry",
+        "last_pool_reject_reason": "experimental_realtime_unavailable",
+        "coin_class": "experimental",
+        "lifecycle_stage": "observing",
+        "factor_health_status": "weak",
+        "profile_status": "unprofiled",
+        "graduation_status": "observing",
+        "direction": "SHORT",
+        "market_state": "mixed"
+      }
+    ],
+    "candidate_pool": [
+      {
+        "symbol": "BTC/USDT:USDT",
+        "scan_rank": 1,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "gate:score_below_mixed_strategy_threshold",
+        "coin_class": "core",
+        "lifecycle_stage": "live_ready",
+        "factor_health_status": "weak",
+        "profile_status": "profiled",
+        "graduation_status": "live_ready",
+        "direction": "SHORT",
+        "market_state": "mixed"
+      },
+      {
+        "symbol": "ETH/USDT:USDT",
+        "scan_rank": 2,
+        "current_pool": "candidate_pool",
+        "pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "last_pool_reject_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+        "coin_class": "core",
+        "lifecycle_stage": "live_ready",
+        "factor_health_status": "weak",
+        "profile_status": "profiled",
+        "graduation_status": "live_ready",
+        "direction": "SHORT",
+        "market_state": "mixed"
+      }
+    ],
+    "tradable_pool": [],
+    "active_position_pool": [],
+    "pool_transition_log": [
+      {
+        "transition_time": "2026-03-19 22:40:42 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "scan_pass_liquidity_volume_volatility_ok",
+        "reject_reason": "gate:sar_trend_misaligned"
+      },
+      {
+        "transition_time": "2026-03-19 22:40:42 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "scan_pass_liquidity_volume_volatility_ok",
+        "reject_reason": "gate:symbol_policy_short_disabled"
+      },
+      {
+        "transition_time": "2026-03-19 22:40:42 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "scan_pass_liquidity_volume_volatility_ok",
+        "reject_reason": "gate:symbol_policy_observer_only"
+      },
+      {
+        "transition_time": "2026-03-21 21:17:52 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "gate:score_below_mixed_strategy_threshold"
+      },
+      {
+        "transition_time": "2026-03-21 21:17:52 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 21:31:06 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:sol_observer_only_until_coin_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 21:31:36 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "gate:mixed_adx_too_low"
+      },
+      {
+        "transition_time": "2026-03-21 21:31:36 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 22:27:18 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:sol_observer_only_until_coin_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 22:27:44 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "market_state_not_compatible"
+      },
+      {
+        "transition_time": "2026-03-21 22:27:44 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 22:44:08 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:sol_observer_only_until_coin_graduates"
+      },
+      {
+        "transition_time": "2026-03-21 22:44:33 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "market_state_not_compatible"
+      },
+      {
+        "transition_time": "2026-03-21 22:44:33 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      },
+      {
+        "transition_time": "2026-03-22 00:20:33 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:sol_observer_only_until_coin_graduates"
+      },
+      {
+        "transition_time": "2026-03-22 00:20:55 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "gate:score_below_mixed_strategy_threshold"
+      },
+      {
+        "transition_time": "2026-03-22 00:20:55 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      },
+      {
+        "transition_time": "2026-03-22 00:26:09 UTC",
+        "symbol": "SOL/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:sol_observer_only_until_coin_graduates"
+      },
+      {
+        "transition_time": "2026-03-22 00:26:28 UTC",
+        "symbol": "BTC/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "gate:score_below_mixed_strategy_threshold"
+      },
+      {
+        "transition_time": "2026-03-22 00:26:28 UTC",
+        "symbol": "ETH/USDT:USDT",
+        "from_pool": "market_scan_pool",
+        "to_pool": "candidate_pool",
+        "reason": "candidate_visible_pending_tradable_checks",
+        "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+      }
+    ],
+    "last_pool_summary": {
+      "market_scan_pool_count": 3,
+      "candidate_pool_count": 2,
+      "tradable_pool_count": 0,
+      "active_position_pool_count": 0,
+      "market_scan_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT",
+        "SOL/USDT:USDT"
+      ],
+      "candidate_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "tradable_symbols": [],
+      "active_position_symbols": [],
+      "scan_visible_count": 3,
+      "scan_visible_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT",
+        "SOL/USDT:USDT"
+      ],
+      "scan_passed_count": 2,
+      "scan_passed_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "candidate_visible_count": 2,
+      "candidate_visible_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "candidate_waiting_count": 2,
+      "candidate_waiting_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "tradable_qualified_count": 0,
+      "tradable_qualified_symbols": [],
+      "active_position_count": 0,
+      "transition_count_this_run": 2,
+      "transitions_this_run": [
+        {
+          "transition_time": "2026-03-22 00:26:28 UTC",
+          "symbol": "BTC/USDT:USDT",
+          "from_pool": "market_scan_pool",
+          "to_pool": "candidate_pool",
+          "reason": "candidate_visible_pending_tradable_checks",
+          "reject_reason": "gate:score_below_mixed_strategy_threshold"
+        },
+        {
+          "transition_time": "2026-03-22 00:26:28 UTC",
+          "symbol": "ETH/USDT:USDT",
+          "from_pool": "market_scan_pool",
+          "to_pool": "candidate_pool",
+          "reason": "candidate_visible_pending_tradable_checks",
+          "reject_reason": "policy_block:eth_short_locked_until_short_side_graduates"
+        }
+      ]
+    },
+    "last_scan_summary": {
+      "scan_visible_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT",
+        "SOL/USDT:USDT"
+      ],
+      "candidate_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "scan_passed_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "rejected_symbols": {
+        "SOL/USDT:USDT": [
+          "experimental_realtime_unavailable"
+        ]
+      }
+    },
+    "last_tradable_summary": {
+      "candidate_visible_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "candidate_waiting_symbols": [
+        "BTC/USDT:USDT",
+        "ETH/USDT:USDT"
+      ],
+      "tradable_symbols": [],
+      "tradable_qualified_symbols": [],
+      "blocked_symbols": {
+        "BTC/USDT:USDT": [
+          "gate:score_below_mixed_strategy_threshold",
+          "mixed_regime_not_graduated_to_paper"
+        ],
+        "ETH/USDT:USDT": [
+          "policy_block:eth_short_locked_until_short_side_graduates",
+          "short_not_graduated_to_paper",
+          "mixed_regime_not_graduated_to_paper"
+        ]
+      }
+    },
+    "last_scheduler_plan": {
+      "generated_at": "2026-03-22 00:26:28 UTC",
+      "decision": "no_trade",
+      "decision_reason": "no_symbol_cleared_tradable_qualification",
+      "selected_symbol": null,
+      "selected_direction": "NONE",
+      "selected_market_state": "none",
+      "selected_rank": null,
+      "selected_scheduler_score": null,
+      "allow_active_position_pool": false,
+      "candidate_rankings": [
+        {
+          "symbol": "BTC/USDT:USDT",
+          "rank": 1,
+          "scheduler_score": 1.2425,
+          "direction": "SHORT",
+          "market_state": "mixed",
+          "tradable_flag": false,
+          "current_pool": "candidate_pool",
+          "lifecycle_stage": "live_ready",
+          "profile_match_status": "mismatched",
+          "factor_health_status": "weak",
+          "scan_score": 85.0,
+          "primary_risks": [
+            "profile_fit_mismatched",
+            "coin_factor_health_weak",
+            "mixed_factor_health_weak"
+          ],
+          "not_selected_reason": "gate:score_below_mixed_strategy_threshold",
+          "allow_active_position_pool": false
+        },
+        {
+          "symbol": "ETH/USDT:USDT",
+          "rank": 2,
+          "scheduler_score": 1.1175,
+          "direction": "SHORT",
+          "market_state": "mixed",
+          "tradable_flag": false,
+          "current_pool": "candidate_pool",
+          "lifecycle_stage": "live_ready",
+          "profile_match_status": "mismatched",
+          "factor_health_status": "weak",
+          "scan_score": 74.06,
+          "primary_risks": [
+            "profile_fit_mismatched",
+            "coin_factor_health_weak",
+            "short_factor_health_weak",
+            "mixed_factor_health_weak",
+            "short_risk_weak"
+          ],
+          "not_selected_reason": "policy_block:eth_short_locked_until_short_side_graduates",
+          "allow_active_position_pool": false
+        },
+        {
+          "symbol": "SOL/USDT:USDT",
+          "rank": 3,
+          "scheduler_score": 0.8429,
+          "direction": "SHORT",
+          "market_state": "mixed",
+          "tradable_flag": false,
+          "current_pool": "market_scan_pool",
+          "lifecycle_stage": "observing",
+          "profile_match_status": "sample_building",
+          "factor_health_status": "weak",
+          "scan_score": 31.52,
+          "primary_risks": [
+            "profile_fit_sample_building",
+            "coin_factor_health_weak",
+            "short_factor_health_weak",
+            "mixed_factor_health_weak",
+            "short_risk_weak"
+          ],
+          "not_selected_reason": "scan_not_passed_candidate_stage",
+          "allow_active_position_pool": false
+        }
+      ],
+      "active_position_conflict_count": 0,
+      "focus_symbol": "BTC/USDT:USDT",
+      "focus_trade_plan_preview": {
+        "symbol": "BTC/USDT:USDT",
+        "timeframe": "1h",
+        "direction": "SHORT",
+        "planned_tradeable_flag": false,
+        "planned_position_posture": "blocked_setup",
+        "planned_policy_context": "observer_only=NO, allow_long=YES, allow_short=YES, coin_class=core, policy_posture=shared_skeleton_open_subject_to_graduation, graduation_locks=none",
+        "planned_atr_regime": "low",
+        "planned_risk_budget_multiplier": 0.92,
+        "planned_atr_participation_posture": "cautious",
+        "planned_atr_management_posture": "conservative",
+        "planned_caution_flags": [
+          "short_body_strength_weak",
+          "short_close_location_weak",
+          "short_breakdown_not_clean",
+          "short_follow_through_not_confirmed",
+          "blocked:score_below_mixed_strategy_threshold",
+          "atr:cautious",
+          "atr_mgmt:conservative"
+        ],
+        "planned_entry_price": 68782.1,
+        "planned_stop_price": 69468.00285714286,
+        "planned_tp1_price": 68210.5142857143,
+        "planned_tp2_price": 67715.14000000001,
+        "planned_stop_distance_atr": 1.7999999999999896,
+        "planned_tp1_distance_atr": 1.500000000000004,
+        "planned_tp2_distance_atr": 2.7999999999999923,
+        "planned_current_pool": "candidate_pool",
+        "planned_pool_enter_reason": "candidate_visible_pending_tradable_checks",
+        "planned_lifecycle_stage": "live_ready",
+        "planned_profile_status": "profiled",
+        "planned_factor_health_status": "weak",
+        "planned_graduation_stage": "live_ready",
+        "planned_scheduler_rank": 1,
+        "planned_scheduler_score": 1.2425,
+        "planned_scheduler_selected": false,
+        "planned_allow_active_position_pool": false,
+        "planned_competition_note": "gate:score_below_mixed_strategy_threshold",
+        "planned_primary_risks": [
+          "profile_fit_mismatched",
+          "coin_factor_health_weak",
+          "mixed_factor_health_weak"
+        ],
+        "planned_trade_plan_summary": "SHORT entry=68782.10 stop=69468.00 tp1=68210.51 tp2=67715.14 posture=blocked_setup exec=isolated@2.00x qty=0.0509 risk=34.90 cost=4.92 atr=cautious/conservative | pool=candidate_pool | rank=1 | selected=NO",
+        "planned_account_capital": 10000.0,
+        "planned_account_equity": 10000.0,
+        "planned_risk_per_trade_pct": 1.0,
+        "planned_risk_amount_quote": 34.90239466372754,
+        "planned_raw_risk_budget_quote": 92.0,
+        "planned_margin_mode": "isolated",
+        "planned_leverage": 2.0,
+        "planned_suggested_entry_price": 68782.1,
+        "planned_stop_loss_price": 69468.00285714286,
+        "planned_take_profit_1": 68210.5142857143,
+        "planned_take_profit_2": 67715.14000000001,
+        "planned_qty": 0.050885332084946513,
+        "planned_tp1_qty": 0.025442666042473257,
+        "planned_tp2_qty": 0.025442666042473257,
+        "planned_notional_value": 3500.0,
+        "planned_estimated_margin_required": 1750.0,
+        "planned_margin_usage_pct": 17.5,
+        "planned_max_margin_usage_pct": 18.0,
+        "planned_max_notional_per_trade": 3500.0,
+        "planned_fee_rate": 0.0004,
+        "planned_slippage_rate": 0.0003,
+        "planned_estimated_entry_cost": 2.45,
+        "planned_estimated_exit_cost": 2.4744316762646092,
+        "planned_estimated_total_cost": 4.924431676264609,
+        "planned_max_loss_with_cost_quote": 39.82682633999215,
+        "planned_execution_posture": "isolated_reduced_risk",
+        "planned_add_position_allowed": false,
+        "planned_reduce_position_allowed": true,
+        "planned_partial_tp_enabled": true,
+        "planned_scale_policy": "add_position=not_allowed|reduce_position=allowed|partial_tp=enabled",
+        "planned_execution_cap_flags": [
+          "margin_usage_cap_applied",
+          "max_notional_cap_applied"
+        ]
+      }
+    },
+    "last_updated": "2026-03-22 00:26:28 UTC",
+    "scan_logic_version": "phase_1_to_7_additive_skeleton"
+  },
+  "research_guardrails": {
+    "research_system_dir": "research_system",
+    "rd_agent_scope": "research_system_only",
+    "rd_agent_direct_main_system_writes_allowed": false,
+    "research_result_ingress": "proposal_report_patch_suggestion_only",
+    "approval_required_before_main_system_change": true
+  },
+  "system_stability_monitor": {
+    "system_warning_today": true,
+    "system_warning_streak_days": 11,
+    "warning_reasons": [
+      "profit_factor_down:3.61->3.61",
+      "factor_replace_candidate:signal_score_bucket"
+    ],
+    "last_evaluated_at": "2026-03-22 00:26:29 UTC",
+    "last_evaluated_mode": "historical",
+    "last_net_pnl": 1760.2352663939232,
+    "last_profit_factor": 3.605657674440088,
+    "last_eth_long_early_failure_rate": 37.5,
+    "last_factor_monitor_flags": {
+      "replace_candidate_factors": [
+        "signal_score_bucket"
+      ],
+      "likely_noisy_factors": [
+        "signal_score_bucket"
+      ],
+      "weakening_recently_factors": [
+        "atr_regime",
+        "entry_quality_stack",
+        "eth_long_cleanliness_gate"
+      ]
+    },
+    "last_warning_signature": "6338e8ae8cb4549868827ec43427570fa4c6b23b"
+  },
+  "module_inventory": {
+    "existing_modules": [
+      "observer_main_flow",
+      "multi_symbol_config_and_symbol_policy",
+      "state_store_symbol_states",
+      "signal_gate_trade_plan_preview",
+      "market_state_strategy_profile",
+      "risk_guard_pause_rules",
+      "position_management",
+      "observer_and_historical_backtest_modes",
+      "dashboard_weekly_report_backtest_summary_diagnostics",
+      "realtime_observation_prototype",
+      "news_context_prototype"
+    ],
+    "enhancement_only_modules": [
+      "dashboard_weekly_backtest_summary_multi_pool_view",
+      "symbol_policy_graduation_overlay",
+      "risk_guard_multi_layer_degrade_overlay",
+      "trade_plan_preview_multi_symbol_scheduler_overlay",
+      "diagnostics_coin_direction_regime_factor_health",
+      "realtime_observation_scan_input_overlay",
+      "state_pool_lifecycle_profile_factor_health_mount_points"
+    ],
+    "new_add_on_modules": [
+      "market_scan_pool_manager",
+      "candidate_pool_manager",
+      "tradable_pool_manager",
+      "active_position_pool_manager",
+      "four_pool_transition_rules",
+      "lifecycle_state_machine",
+      "graduation_mechanism",
+      "strategy_profile_layer",
+      "layered_factor_health_layer",
+      "dynamic_multi_symbol_semi_auto_scheduler",
+      "main_vs_research_split",
+      "research_result_guardrails",
+      "research_system_folder"
+    ],
+    "conflict_points": [
+      "legacy_per_symbol_open_position_flow_vs_single_active_position_pool: kept as additive advisory layer for now; not forcibly rewritten."
+    ]
+  }
+}
